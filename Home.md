@@ -1,6 +1,6 @@
 # Game Input Command Server (Windows)
 ## Installation
-* [Local Link](test)
+* [Download Zip](https://github.com/Terence-D/GameInputCommandServer/releases)
 ## Starting and running the Server
 **Note:  This requires Admin access rights to start a Network Server.  I'm going to see if I can get around needing it, but until then it will ask when you launch.  One of the many reasons I wanted this open source so people can verify this software is all above board. :)**
 1.  Extract the files from above to a location of your choosing (I'll look at adding an installer)
