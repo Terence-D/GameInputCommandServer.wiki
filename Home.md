@@ -10,7 +10,7 @@
 *  Password:  This is the password to prevent just anyone from connecting to the server.  The GIC Client needs to use the same password
 *  Target:  This is the "name" of the application window.  For example Star Citizen uses "Star Citizen" (without quotes).  Notepad by default is "Untitled - Notepad"  If you Alt tab, you'll see the title of the window at the top of each thumbnail.  That's the text to use.
 
-**Click Start to begin!**
+**Click Start to begin!**  You can now use the GIC Client - located here: https://github.com/Terence-D/GamingInterfaceClientAndroid
 ## Notes
 *  The Client will also need to know your computers IP Address - if you are unsure how to get that, try this link below - I'll look at adding that information to the server itself in the future.
 https://www.groovypost.com/howto/find-windows-10-device-ip-address/
